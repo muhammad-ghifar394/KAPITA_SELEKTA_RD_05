@@ -66,7 +66,7 @@ Seluruh tautan di bawah mengarah ke berkas yang tersedia di repositori ini.
 - [Hasil Evaluasi System Usability Scale (SUS)](07-Luaran/SUS.xlsx)
 
 ### 8. Logbook
-- [Logbook Kelompok](08-Logbook/124140091.docx)
+- [Logbook Kelompok](08-Logbook)
 
 ### 9. Video
 - [Video Individu](09-Video)
