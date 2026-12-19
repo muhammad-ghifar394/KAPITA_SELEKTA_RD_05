@@ -68,6 +68,9 @@ Seluruh tautan di bawah mengarah ke berkas yang tersedia di repositori ini.
 ### 8. Logbook
 - [Logbook Kelompok](08-Logbook/124140091.docx)
 
+### 9. Video
+- [Video Individu](09-Video/124140091.docx)
+
 ## 🛠️ Teknologi
 
 - **React** — antarmuka aplikasi.
