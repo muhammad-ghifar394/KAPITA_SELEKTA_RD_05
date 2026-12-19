@@ -69,7 +69,7 @@ Seluruh tautan di bawah mengarah ke berkas yang tersedia di repositori ini.
 - [Logbook Kelompok](08-Logbook/124140091.docx)
 
 ### 9. Video
-- [Video Individu](09-Video/124140091.docx)
+- [Video Individu](09-Video)
 
 ## 🛠️ Teknologi
 
